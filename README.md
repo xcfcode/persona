@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # PERSONA
@@ -111,7 +113,7 @@ The Big Five (OCEAN) model defines 10 trait poles:
 | Openness | `inventive` | `consistent` |
 | Conscientiousness | `dependable` | `careless` |
 | Extraversion | `outgoing` | `solitary` |
-| Agreeableness | `compassionate` | `self-interested` |
+| Agreeableness | `compassionate` | `aloof` |
 | Neuroticism | `nervous` | `calm` |
 
 **Step 1: Generate contrastive activations**
